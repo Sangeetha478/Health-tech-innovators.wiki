@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .team-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 20px;
+            background-color: #fff;
+        }
+        .team-member {
+            text-align: center;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            height: auto;
+        }
+        .team-member h3 {
+            margin: 10px 0;
+            font-size: 20px;
+            color: #333;
+        }
+        .team-member p {
+            font-size: 14px;
+            color: #777;
+        }
+        .team-member .email a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+        .team-member .email a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="team-container">
+        <!-- Team Member 1 -->
+        <div class="team-member">
+            <h3>Sangeetha R Shisanalli</h3>
+            <p><strong>USN:01fe24bec250</strong></p>
+            <p><strong>Roll No:1414</strong></p>
+            <p class=01fe24bec250@kletech.ac.in><strong>Email:</strong> <a href="01fe24bec250@kletech.ac.in">01fe24bec250@kletech.ac.in</a></p>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="team-member">
+            <h3>Sanjana S Mamadapur</h3>
+            <p><strong>USN:01fe24bec253</strong></p>
+            <p><strong>Roll No:1417</strong></p>
+            <p class=01fe24bec253@kletech.ac.in><strong>Email:</strong> <a href="01fe24bec253@kletech.ac.in">01fe24bec253@kletech.ac.in</a></p>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="team-member">
+            <h3>Madan V Nellur</h3>
+            <p><strong>USN:01fe24bec005</strong></p>
+            <p><strong>Roll No:1448</strong></p>
+            <p class=01fe24bec005@kletech.ac.in><strong>Email:</strong> <a href="01fe24bec005@kletech.ac.in">01fe24bec005@kletech.ac.in</a></p>
+        </div>
+
+        <!-- Team Member 4 -->
+        <div class="team-member">
+            <h3>Sharat P Gudsalamani</h3>
+            <p><strong>USN:01fe24bec257</strong></p>
+            <p><strong>Roll No:1454</strong></p>
+            <p class=01fe24bec257@kletech.ac.in><strong>Email:</strong> <a href="01fe24bec257@kletech.ac.in">01fe24bec257@kletech.ac.in</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
