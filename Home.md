@@ -1,1 +1,1 @@
-Welcome to the Health-tech-innovators wiki!
+Welcome to the Health tech Innovators
