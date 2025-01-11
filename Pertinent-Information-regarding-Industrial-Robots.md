@@ -74,56 +74,56 @@ Jointed arm (Articulated) robots: An articulated robot uses all the three revolu
                 <td>3</td>
                 <td>Sensors</td>
                 <td>They are used to sense any kind of change in the surroundings to which the robot can respond</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://www.futurelearn.com/info/courses/begin-robotics/0/steps/2860#:~:text=An%20actuator%20is%20a%20device,a%20robot%20arm%20to%20rotate.<input type="" placeholder=""></td>
             </tr>
             <!-- Row 4 -->
             <tr>
                 <td>4</td>
                 <td>Transmission</td>
                 <td>This is used between actuator and grippers and is used to control/maintain the speed of motors</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Transmission_(mechanical_device)<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 5 -->
             <tr>
                 <td>5</td>
                 <td>Controllers (ex. Arduino)</td>
                 <td>They provide intelligence to the entire robotic system and use the necessary software to make the robot funtion as per the need</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://robotsdoneright.com/Articles/robotic-controller.html<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 6 -->
             <tr>
                 <td>6</td>
                 <td>Electric Actuators</td>
                 <td>DC Motors: 1)Steppers :A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is correctly sized to the application in respect to torque and speed.</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Main_Page<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 7 -->
             <tr>
                 <td>7</td>
                 <td></td>
                 <td>BLDC motors :A brushless DC electric motor (BLDC), also known as an electronically commutated motor, is a synchronous motor using a direct current (DC) electric power supply. It uses an electronic controller to switch DC currents to the motor windings producing magnetic fields which effectively rotate in space and which the permanent magnet rotor follows.</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Main_Page<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 8 -->
             <tr>
                 <td>8</td>
                 <td></td>
                 <td>H-Bridge: A H-bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Main_Page<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 9 -->
             <tr>
                 <td>9</td>
                 <td></td>
                 <td>Brushed DC Motors: A brushed DC electric motor is an internally commutated electric motor designed to be run from a direct current power source and utilizing an electric brush for contact.</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Main_Page<input type="text" placeholder="Enter Value"></td>
             </tr>
             <!-- Row 10 -->
             <tr>
                 <td>10</td>
                 <td></td>
                 <td>Drivers:Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.</td>
-                <td><input type="text" placeholder="Enter Value"></td>
+                <td>https://en.wikipedia.org/wiki/Main_Page<input type="text" placeholder="Enter Value"></td>
             </tr>
         </tbody>
     </table>
